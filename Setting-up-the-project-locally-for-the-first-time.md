@@ -3,7 +3,7 @@
 There are some basic elements you will need in order to successfully get yourself started into working on this project:
 
 * An IDE. We use [VSCode](https://code.visualstudio.com/) but any IDE would work
-  * Consider adding these extensions to VSCode: ESLint (Dirk Baeumer), Live Server (Ritwick Day)
+  * Consider adding these extensions to VSCode: ESLint (Dirk Baeumer), Live Server (Ritwick Day), Jest (Orta)
 * [Git](https://git-scm.com/) installed in your computer
 * [NodeJS](https://nodejs.org/) version 14.x or higher
 * (Optional) [yarn](https://yarnpkg.com/) or you can stick to using `npm` but our instructions will be based on yarn

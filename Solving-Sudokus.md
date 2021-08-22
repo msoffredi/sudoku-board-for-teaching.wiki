@@ -6,6 +6,17 @@
 
 **Group** - 9 cells arranged in a 3x3 pattern. There are 9 groups in a sudoku puzzle, also arranged in a 3x3 pattern.
 
+## Difficulty Levels
+
+**T** - Trivial
+
+**E** - Easy
+
+**M** - Moderate
+
+**D** - Difficult
+
+*A **+ sign** after a letter means "a bit more difficult than...", e.g., E+ means "a bit more difficult than easy but not quite moderate"*
 
 ## Logic Patterns
 

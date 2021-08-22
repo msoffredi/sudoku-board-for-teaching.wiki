@@ -9,13 +9,17 @@
 
 ## Logic Patterns
 
-1. ### The Missing Number
+1. ### The Missing Number (T)
 > This is when in a group, column, or row there's only one missing number, then the missing number (from 1 to 9) is the one that fills the group, column, or row.
 
-2. ### Group column/row direct deduction
-> This is when you have a number present in 2 groups in a column (or a row) and the remaining group in that same column (or row) has the column where the 3rd number should go with 2 prefilled numbers already. Then the only empty cell should be where the missing 3rd number should go. Again, this could happen with a group-column combination or a group-row one.
+2. ### Column **or** row reducing a group (E)
+> This is when you have a number, and by looking at all the columns **or** rows already covered for a given number missing in a given group, there's only one available cell where the number could go.
 
-3. ### Column row direct deduction
+3. ### Column **and** row reducing a group (E)
+> Similar to pattern #2, this one is a bit more complicated because it combines all 3 dimensions: columns, rows, and groups. This is when you have a number, and by looking at all the columns **and** rows already covered for a given number missing in a given group, there's only one available cell where the number could go.
+
+4. ### Column row direct deduction (M)
 > Similar to pattern #2, this is when you have a column with 2+ empty cells and one of the missing numbers has occurrences present in all the rows but one. Then that row points where the missing number should go since all the other ones would conflict with the present numbers in those rows. This can be also evaluated in the opposite combination of row-column combination.
 
-4. 
+5. ### Virtual column/row (D)
+> This is a level up to any of the previous patterns #2-4 where we eliminate a column or row without knowing exactly where a number goes but knowing it goes in that column/row. This happens frequently when you don't have any other column or row as an option, but still, you have 2 or more cell candidates where the number may end up entered.

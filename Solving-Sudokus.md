@@ -34,3 +34,6 @@
 
 5. ### Virtual column/row (D-D+)
 > This is a level up to any of the previous patterns #2-4 where we eliminate a column or row without knowing exactly where a number goes but knowing it goes in that column/row. This happens frequently when you don't have any other column or row as an option, but still, you have 2 or more cell candidates where the number may end up entered. If this pattern is used combined with an easy one (E or E+), then its difficulty is D as difficult, but if it is combined with a moderate (M or M+) pattern, then its difficulty is D+.
+
+6. ### Double Virtual column/row (VD-VD+)
+> This is a situation where 2 previously detected virtual columns can be combined into 2 more cross-detected virtual columns/rows since the numbers inevitably go in one or the other cells on each previously detected virtual column, creating 2 new virtual rows/columns to be used to eliminate other areas. Similar to #5, this pattern is typically combined with another pattern #2-4. In some cases, it could be combined with #5 too.
